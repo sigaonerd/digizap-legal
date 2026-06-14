@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>DigiZap — Termos de Uso e Política de Privacidade</title>
+<meta name="description" content="Termos de Uso e Política de Privacidade do aplicativo DigiZap." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+<style>
+  :root{
+    --blue:#2F6BF0; --grad:linear-gradient(135deg,#3B79F6 0%,#5C6FE3 100%);
+    --ink:#101A33; --ink2:#27324C; --sub:#6B7790; --faint:#9AA4BA;
+    --line:#E6EAF3; --wa:#25D366; --waDk:#1FAE55;
+    --bg:#EEF2FB; --card:#ffffff;
+    --maxw:1080px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  html{scroll-behavior:smooth;}
+  body{
+    font-family:"Plus Jakarta Sans",-apple-system,system-ui,sans-serif;
+    color:var(--ink); background:var(--bg);
+    -webkit-font-smoothing:antialiased; line-height:1.6;
+  }
+  a{color:var(--blue);text-decoration:none;}
+  a:hover{text-decoration:underline;}
+
+  /* Header */
+  .hero{
+    position:relative; overflow:hidden; color:#fff;
+    background:var(--grad);
+  }
+  .hero::after{content:"";position:absolute;inset:0;
+    background:radial-gradient(120% 90% at 82% 0%,rgba(255,255,255,.22),transparent 55%);
+    pointer-events:none;}
+  .hero-inner{position:relative;max-width:var(--maxw);margin:0 auto;padding:34px 28px 40px;}
+  .topbar{display:flex;align-items:center;justify-content:space-between;gap:16px;}
+  .brand{display:flex;align-items:center;gap:13px;}
+  .brand .name{font-size:22px;font-weight:800;letter-spacing:-.4px;}
+  .brand .name span{opacity:.92;}
+  .logo{width:46px;height:46px;flex-shrink:0;filter:drop-shadow(0 8px 18px rgba(16,26,51,.25));}
+  .langtoggle{display:flex;gap:3px;padding:4px;border-radius:12px;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.25);}
+  .langtoggle button{border:none;cursor:pointer;background:transparent;color:rgba(255,255,255,.85);
+    font-family:inherit;font-size:13px;font-weight:700;padding:6px 13px;border-radius:9px;transition:.15s;}
+  .langtoggle button.on{background:#fff;color:var(--blue);}
+  .hero h1{margin-top:30px;font-size:34px;font-weight:800;letter-spacing:-.8px;line-height:1.12;max-width:680px;}
+  .hero .lede{margin-top:12px;font-size:16px;font-weight:500;color:rgba(255,255,255,.92);max-width:640px;}
+  .updated{margin-top:18px;display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:600;
+    background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.25);padding:7px 13px;border-radius:999px;}
+  .updated .dot{width:7px;height:7px;border-radius:50%;background:var(--wa);}
+
+  /* Layout */
+  .layout{max-width:var(--maxw);margin:0 auto;padding:0 28px 80px;
+    display:grid;grid-template-columns:248px 1fr;gap:40px;align-items:start;}
+  .toc{position:sticky;top:24px;margin-top:-34px;}
+  .toc-card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px;
+    box-shadow:0 14px 36px rgba(40,70,150,.08);}
+  .toc-title{font-size:11px;font-weight:800;letter-spacing:.7px;text-transform:uppercase;color:var(--faint);margin-bottom:12px;}
+  .toc a{display:block;color:var(--sub);font-size:13.5px;font-weight:600;padding:6px 10px;border-radius:9px;line-height:1.35;}
+  .toc a:hover{background:#F4F6FB;color:var(--ink);text-decoration:none;}
+  .toc .grp{font-size:13px;font-weight:800;color:var(--ink);margin:14px 0 4px;padding:0 10px;}
+  .toc .grp:first-child{margin-top:0;}
+
+  .content{min-width:0;margin-top:6px;}
+  .doc{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:40px 44px;
+    box-shadow:0 18px 50px rgba(16,26,51,.07);margin-bottom:28px;}
+  .doc-head{display:flex;align-items:center;gap:14px;padding-bottom:20px;margin-bottom:8px;border-bottom:1px solid var(--line);}
+  .doc-badge{width:44px;height:44px;border-radius:13px;background:var(--grad);display:flex;align-items:center;justify-content:center;
+    box-shadow:0 8px 18px rgba(59,121,246,.32);flex-shrink:0;}
+  .doc-head h2{font-size:25px;font-weight:800;letter-spacing:-.5px;white-space:nowrap;}
+  section.sec{scroll-margin-top:90px;padding-top:26px;}
+  section.sec h3{font-size:18px;font-weight:800;color:var(--ink);letter-spacing:-.2px;margin-bottom:6px;
+    display:flex;gap:10px;align-items:baseline;}
+  section.sec h3 .num{color:var(--blue);font-weight:800;font-size:15px;min-width:26px;}
+  .sec p{color:var(--ink2);font-size:15px;margin:10px 0;text-wrap:pretty;}
+  .sec h4{font-size:14.5px;font-weight:700;color:var(--ink);margin:16px 0 4px;}
+  .sec ul{margin:10px 0 10px 4px;padding:0;list-style:none;}
+  .sec ul li{position:relative;padding-left:22px;color:var(--ink2);font-size:15px;margin:7px 0;}
+  .sec ul li::before{content:"";position:absolute;left:4px;top:9px;width:7px;height:7px;border-radius:2px;background:var(--blue);opacity:.55;}
+  .note{margin-top:14px;display:flex;gap:11px;padding:14px 16px;border-radius:14px;
+    background:rgba(59,121,246,.07);border:1px solid rgba(59,121,246,.14);}
+  .note .ico{flex-shrink:0;margin-top:1px;}
+  .note p{margin:0;font-size:13.5px;color:var(--ink2);font-weight:500;}
+  mark{background:#FFF3D6;color:#7A5A12;padding:1px 5px;border-radius:5px;font-weight:600;}
+
+  footer{max-width:var(--maxw);margin:0 auto;padding:0 28px 60px;}
+  .foot-card{background:var(--ink);color:#fff;border-radius:22px;padding:30px 34px;
+    display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap;}
+  .foot-card .fl{display:flex;align-items:center;gap:14px;}
+  .foot-card .name{font-size:18px;font-weight:800;}
+  .foot-card .meta{font-size:13px;color:rgba(255,255,255,.6);margin-top:3px;}
+  .foot-card a.mail{color:#fff;font-weight:700;background:rgba(255,255,255,.12);padding:11px 18px;border-radius:12px;border:1px solid rgba(255,255,255,.2);}
+  .foot-card a.mail:hover{background:rgba(255,255,255,.2);text-decoration:none;}
+
+  /* Responsive */
+  @media (max-width:860px){
+    .layout{grid-template-columns:1fr;gap:0;padding-bottom:60px;}
+    .toc{position:static;margin-top:0;margin-bottom:22px;}
+    .toc-card{margin-top:-18px;}
+    .doc{padding:30px 22px;border-radius:20px;}
+    .hero h1{font-size:27px;}
+    .hero-inner{padding:24px 22px 34px;}
+    .layout, footer, .hero-inner{padding-left:18px;padding-right:18px;}
+  }
+
+  /* Print */
+  @media print{
+    body{background:#fff;}
+    .hero{background:#fff;color:var(--ink);}
+    .hero::after{display:none;}
+    .langtoggle,.toc{display:none!important;}
+    .layout{grid-template-columns:1fr;padding:0;}
+    .doc{box-shadow:none;border:none;border-radius:0;padding:0;margin-bottom:30px;}
+    .updated{background:none;border:1px solid var(--line);color:var(--sub);}
+    .foot-card{background:#fff;color:var(--ink);border:1px solid var(--line);}
+    .foot-card .meta{color:var(--sub);}
+    .foot-card a.mail{color:var(--ink);border:1px solid var(--line);background:none;}
+    a{color:var(--ink);}
+  }
+</style>
+</head>
+<body>
+
+<div class="hero">
+  <div class="hero-inner">
+    <div class="topbar">
+      <div class="brand">
+        <svg class="logo" viewBox="0 0 1024 1024" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <defs>
+            <linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity="0"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></linearGradient>
+          </defs>
+          <rect width="1024" height="1024" rx="232" fill="#ffffff" fill-opacity="0.14"/>
+          <rect x="2" y="2" width="1020" height="1020" rx="231" fill="none" stroke="#ffffff" stroke-opacity="0.5" stroke-width="3"/>
+          <g transform="translate(157.6,143) scale(26)">
+            <path d="M21.3 3.2 2.7 10.4c-.9.35-.86 1.65.05 1.95l5.5 1.8 2.1 6.2c.27.8 1.32.95 1.8.26l2.5-3.55 5.2 3.8c.6.44 1.46.1 1.6-.63L23 4.3c.16-.85-.72-1.5-1.7-1.1z" fill="#ffffff"/>
+            <path d="M8.45 14.35 18.6 6.1 10.2 15.1l-.05 4.1z" fill="#ffffff" fill-opacity="0.5"/>
+          </g>
+          <circle cx="706" cy="648" r="150" fill="#ffffff"/>
+          <circle cx="706" cy="648" r="126" fill="#25D366"/>
+          <path d="M652 650 L690 690 L764 612" fill="none" stroke="#ffffff" stroke-width="28" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <div class="name">Digi<span>Zap</span></div>
+      </div>
+      <div class="langtoggle" id="lang">
+        <button data-lang="pt" class="on">PT</button>
+        <button data-lang="en">EN</button>
+      </div>
+    </div>
+    <h1 id="h-title">Termos de Uso e Política de Privacidade</h1>
+    <p class="lede" id="h-lede">Leia com atenção como o DigiZap funciona, quais são as regras de uso e como tratamos os seus dados.</p>
+    <div class="updated"><span class="dot"></span><span id="h-updated">Última atualização: 13 de junho de 2026</span></div>
+  </div>
+</div>
+
+<div class="layout">
+  <nav class="toc"><div class="toc-card">
+    <div class="toc-title" id="toc-title">Conteúdo</div>
+    <div id="toc"></div>
+  </div></nav>
+  <main class="content" id="content"></main>
+</div>
+
+<footer>
+  <div class="foot-card">
+    <div class="fl">
+      <svg width="40" height="40" viewBox="0 0 1024 1024" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <rect width="1024" height="1024" rx="232" fill="#2F6BF0"/>
+        <g transform="translate(157.6,143) scale(26)"><path d="M21.3 3.2 2.7 10.4c-.9.35-.86 1.65.05 1.95l5.5 1.8 2.1 6.2c.27.8 1.32.95 1.8.26l2.5-3.55 5.2 3.8c.6.44 1.46.1 1.6-.63L23 4.3c.16-.85-.72-1.5-1.7-1.1z" fill="#fff"/></g>
+        <circle cx="706" cy="648" r="150" fill="#fff"/><circle cx="706" cy="648" r="126" fill="#25D366"/>
+        <path d="M652 650 L690 690 L764 612" fill="none" stroke="#fff" stroke-width="28" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      <div>
+        <div class="name">DigiZap</div>
+        <div class="meta" id="f-meta">Sigaonerd</div>
+      </div>
+    </div>
+    <a class="mail" id="f-mail" href="mailto:digizap@sigaonerd.com.br">digizap@sigaonerd.com.br</a>
+  </div>
+</footer>
+
+<script>
+/* ============================ CONTEÚDO ============================ */
+const ICON_INFO = '<svg class="ico" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#3B79F6" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 11v5"/><circle cx="12" cy="7.6" r="0.4" fill="#3B79F6"/></svg>';
+
+const DOC = {
+  pt: {
+    title:"Termos de Uso e Política de Privacidade",
+    lede:"Leia com atenção como o DigiZap funciona, quais são as regras de uso e como tratamos os seus dados.",
+    updated:"Última atualização: 13 de junho de 2026",
+    tocTitle:"Conteúdo",
+    footMeta:"Sigaonerd",
+    docs:[
+      { id:"termos", title:"Termos de Uso", secs:[
+        { h:"Aceitação dos Termos", b:[
+          {t:"p",x:"Estes Termos de Uso (\"Termos\") regem o uso do aplicativo <strong>DigiZap</strong> (\"App\"), disponibilizado por Sigaonerd (\"nós\"). Ao baixar, acessar ou usar o App, você concorda com estes Termos. Caso não concorde, não utilize o App."}
+        ]},
+        { h:"Descrição do serviço", b:[
+          {t:"p",x:"O DigiZap permite iniciar conversas no WhatsApp digitando um número de telefone, <strong>sem a necessidade de salvar o contato na agenda</strong> do seu dispositivo. Ao tocar em \"Abrir WhatsApp\", o App direciona você ao WhatsApp por meio de um link padrão (wa.me)."},
+          {t:"p",x:"O DigiZap é um aplicativo independente e <mark>não é afiliado, patrocinado ou endossado pelo WhatsApp LLC ou pela Meta Platforms, Inc.</mark> \"WhatsApp\" é marca registrada de seus respectivos titulares."}
+        ]},
+        { h:"Elegibilidade", b:[
+          {t:"p",x:"Você declara ter pelo menos 13 anos de idade ou possuir consentimento de seus pais/responsáveis para usar o App, e capacidade legal para aceitar estes Termos."}
+        ]},
+        { h:"Uso permitido e condutas proibidas", b:[
+          {t:"p",x:"Você concorda em usar o App apenas para fins lícitos e pessoais. É expressamente proibido:"},
+          {t:"ul",x:[
+            "Enviar spam, mensagens em massa não solicitadas ou praticar marketing abusivo;",
+            "Utilizar o App para assédio, fraude, golpes ou qualquer atividade ilegal;",
+            "Violar os Termos de Serviço do WhatsApp/Meta ou direitos de terceiros;",
+            "Tentar realizar engenharia reversa, descompilar ou interferir no funcionamento do App;",
+            "Coletar dados de terceiros sem autorização."
+          ]},
+          {t:"p",x:"Você é o único responsável pelos números que insere e pelas mensagens que envia por meio do WhatsApp."}
+        ]},
+        { h:"Relação com o WhatsApp e serviços de terceiros", b:[
+          {t:"p",x:"O App apenas facilita a abertura de uma conversa no WhatsApp. O envio e o recebimento de mensagens ocorrem inteiramente dentro do WhatsApp, que é um serviço de terceiros sujeito aos seus próprios termos e políticas. Não temos controle sobre o conteúdo, a disponibilidade ou as práticas de privacidade do WhatsApp."}
+        ]},
+        { h:"Publicidade", b:[
+          {t:"p",x:"O DigiZap é gratuito e <strong>sustentado por publicidade</strong>. Podemos exibir anúncios, inclusive anúncios em banner e anúncios em tela cheia (intersticiais) exibidos antes do redirecionamento ao WhatsApp. Os anúncios são fornecidos por redes de publicidade parceiras (ver Política de Privacidade)."}
+        ]},
+        { h:"Recursos e funcionalidades", b:[
+          {t:"p",x:"Recursos como a definição de uma <strong>mensagem padrão</strong> e o <strong>histórico</strong> dos últimos números utilizados são oferecidos para sua conveniência e podem ser alterados, adicionados ou removidos a qualquer momento. Caso o App venha a oferecer compras ou recursos pagos, as condições aplicáveis serão informadas no momento da contratação, por meio das lojas de aplicativos (App Store/Google Play)."}
+        ]},
+        { h:"Propriedade intelectual", b:[
+          {t:"p",x:"O App, sua marca, logotipo, design e código são de titularidade de Sigaonerd e protegidos por lei. Estes Termos não concedem a você qualquer direito sobre tais elementos, exceto a licença limitada, pessoal e intransferível de uso do App."}
+        ]},
+        { h:"Isenção de garantias", b:[
+          {t:"p",x:"O App é fornecido \"no estado em que se encontra\" e \"conforme disponível\", sem garantias de qualquer natureza. Não garantimos que o App estará livre de erros, ininterrupto ou que o redirecionamento ao WhatsApp funcionará em todos os dispositivos ou situações."}
+        ]},
+        { h:"Limitação de responsabilidade", b:[
+          {t:"p",x:"Na máxima extensão permitida pela lei aplicável, Sigaonerd não será responsável por danos indiretos, incidentais ou consequenciais decorrentes do uso ou da impossibilidade de uso do App, incluindo mensagens enviadas a números incorretos."}
+        ]},
+        { h:"Alterações nos Termos", b:[
+          {t:"p",x:"Podemos atualizar estes Termos periodicamente. A versão vigente será sempre identificada pela data de \"Última atualização\". O uso continuado do App após alterações constitui aceitação dos novos Termos."}
+        ]},
+        { h:"Lei aplicável e foro", b:[
+          {t:"p",x:"Estes Termos são regidos pelas leis da República Federativa do Brasil. Fica eleito o foro da comarca de Maringá/PR para dirimir quaisquer controvérsias, com renúncia a qualquer outro, por mais privilegiado que seja."}
+        ]},
+        { h:"Contato", b:[
+          {t:"p",x:"Dúvidas sobre estes Termos podem ser enviadas para <a href=\"mailto:digizap@sigaonerd.com.br\">digizap@sigaonerd.com.br</a>."}
+        ]}
+      ]},
+      { id:"privacidade", title:"Política de Privacidade", secs:[
+        { h:"Introdução", b:[
+          {t:"p",x:"Esta Política de Privacidade explica como o <strong>DigiZap</strong> trata informações ao ser utilizado. Valorizamos a sua privacidade e adotamos o princípio da minimização de dados. Esta Política deve ser lida em conjunto com os Termos de Uso."},
+          {t:"note",x:"Resumo: o DigiZap não possui cadastro/login. Os números digitados, a mensagem padrão e o histórico ficam <strong>armazenados apenas no seu dispositivo</strong>. Não acessamos a sua agenda de contatos."}
+        ]},
+        { h:"Dados que tratamos", b:[
+          {t:"h4",x:"Informações fornecidas por você"},
+          {t:"ul",x:[
+            "Números de telefone que você digita para abrir conversas;",
+            "Mensagem padrão que você opcionalmente define;",
+            "Histórico dos últimos números utilizados (até 10)."
+          ]},
+          {t:"p",x:"Esses dados são gravados <strong>localmente no seu dispositivo</strong> e não são enviados aos nossos servidores."},
+          {t:"h4",x:"Informações coletadas automaticamente"},
+          {t:"p",x:"Nossos parceiros de publicidade e análise podem coletar dados do dispositivo (como identificador de publicidade, modelo, sistema operacional, idioma e dados de uso/diagnóstico) para exibir anúncios e medir desempenho, conforme as políticas deles."},
+          {t:"p",x:"<strong>Não coletamos</strong> a sua lista de contatos/agenda e <strong>não temos acesso</strong> ao conteúdo das suas conversas no WhatsApp."}
+        ]},
+        { h:"Como usamos os dados", b:[
+          {t:"ul",x:[
+            "Fornecer a função principal de abrir conversas no WhatsApp;",
+            "Manter o histórico e a mensagem padrão no seu dispositivo;",
+            "Exibir e medir anúncios que mantêm o App gratuito;",
+            "Diagnosticar problemas e melhorar a estabilidade e a experiência."
+          ]}
+        ]},
+        { h:"Armazenamento local", b:[
+          {t:"p",x:"As informações que você insere permanecem no armazenamento local do dispositivo. Ao desinstalar o App ou usar a opção \"Limpar\" no histórico, esses dados locais são removidos."}
+        ]},
+        { h:"Publicidade e parceiros", b:[
+          {t:"p",x:"Para sustentar o App gratuitamente, utilizamos redes de publicidade — por exemplo, o <strong>Google AdMob</strong>. Essas redes podem usar identificadores de publicidade e cookies/SDKs para exibir anúncios potencialmente personalizados. Saiba mais e ajuste suas preferências em:"},
+          {t:"ul",x:[
+            "Privacidade do Google / AdMob: <a href=\"https://policies.google.com/privacy\" target=\"_blank\" rel=\"noopener\">policies.google.com/privacy</a>",
+            "Como o Google usa dados: <a href=\"https://policies.google.com/technologies/partner-sites\" target=\"_blank\" rel=\"noopener\">policies.google.com/technologies/partner-sites</a>"
+          ]},
+          {t:"p",x:"Dependendo da sua região e do seu consentimento, os anúncios podem ser personalizados ou não personalizados."}
+        ]},
+        { h:"Compartilhamento de dados", b:[
+          {t:"p",x:"Não vendemos os seus dados pessoais. O compartilhamento ocorre apenas com provedores de publicidade/análise necessários ao funcionamento do App, ou quando exigido por lei, ordem judicial ou autoridade competente."}
+        ]},
+        { h:"Redirecionamento ao WhatsApp", b:[
+          {t:"p",x:"Ao abrir uma conversa, você é direcionado para o aplicativo ou site do WhatsApp. A partir desse momento, o tratamento das suas informações passa a ser regido pela política de privacidade do WhatsApp/Meta, sobre a qual não temos controle."}
+        ]},
+        { h:"Permissões do dispositivo", b:[
+          {t:"p",x:"O App é projetado para funcionar com o mínimo de permissões. Não solicitamos acesso à sua agenda de contatos para a função principal. Eventuais permissões adicionais, se necessárias, serão solicitadas de forma transparente no momento do uso."}
+        ]},
+        { h:"Segurança", b:[
+          {t:"p",x:"Adotamos medidas técnicas e organizacionais razoáveis para proteger as informações. Contudo, nenhum método de transmissão ou armazenamento é totalmente seguro, e não podemos garantir segurança absoluta."}
+        ]},
+        { h:"Retenção e exclusão", b:[
+          {t:"p",x:"Os dados locais permanecem no dispositivo até que você os apague (via \"Limpar\" no histórico ou desinstalação do App). Dados tratados por parceiros de publicidade seguem as políticas de retenção deles."}
+        ]},
+        { h:"Privacidade de crianças", b:[
+          {t:"p",x:"O App não se destina a menores de 13 anos. Não coletamos intencionalmente dados de crianças. Se você acredita que uma criança nos forneceu dados, entre em contato para que possamos tomar as providências cabíveis."}
+        ]},
+        { h:"Seus direitos", b:[
+          {t:"p",x:"Conforme a legislação aplicável (incluindo a LGPD — Lei nº 13.709/2018 — e, quando aplicável, o GDPR), você pode ter o direito de acessar, corrigir, excluir, portar ou se opor ao tratamento dos seus dados, bem como retirar consentimento. Para exercer esses direitos, contate-nos pelo e-mail abaixo."}
+        ]},
+        { h:"Transferências internacionais", b:[
+          {t:"p",x:"Provedores de publicidade e análise podem tratar dados em servidores localizados em outros países. Nesses casos, são adotadas salvaguardas adequadas conforme a legislação aplicável."}
+        ]},
+        { h:"Alterações nesta Política", b:[
+          {t:"p",x:"Esta Política pode ser atualizada periodicamente. A data de \"Última atualização\" indica a versão vigente. Recomendamos revisá-la com frequência."}
+        ]},
+        { h:"Contato e Encarregado (DPO)", b:[
+          {t:"p",x:"Para dúvidas, solicitações ou exercício de direitos relativos à privacidade, fale com o nosso encarregado pelo tratamento de dados: <a href=\"mailto:digizap@sigaonerd.com.br\">digizap@sigaonerd.com.br</a>. Responsável: Sigaonerd."}
+        ]}
+      ]}
+    ]
+  },
+  en: {
+    title:"Terms of Use & Privacy Policy",
+    lede:"Read carefully how DigiZap works, the rules of use, and how we handle your data.",
+    updated:"Last updated: June 13, 2026",
+    tocTitle:"Contents",
+    footMeta:"Sigaonerd",
+    docs:[
+      { id:"terms", title:"Terms of Use", secs:[
+        { h:"Acceptance of Terms", b:[
+          {t:"p",x:"These Terms of Use (\"Terms\") govern your use of the <strong>DigiZap</strong> application (\"App\"), provided by Sigaonerd (\"we\"). By downloading, accessing, or using the App, you agree to these Terms. If you do not agree, do not use the App."}
+        ]},
+        { h:"Service description", b:[
+          {t:"p",x:"DigiZap lets you start WhatsApp chats by entering a phone number, <strong>without having to save the contact</strong> to your device. When you tap \"Open WhatsApp\", the App redirects you to WhatsApp through a standard link (wa.me)."},
+          {t:"p",x:"DigiZap is an independent app and is <mark>not affiliated with, sponsored, or endorsed by WhatsApp LLC or Meta Platforms, Inc.</mark> \"WhatsApp\" is a trademark of its respective owners."}
+        ]},
+        { h:"Eligibility", b:[
+          {t:"p",x:"You represent that you are at least 13 years old or have your parent/guardian's consent to use the App, and that you have the legal capacity to accept these Terms."}
+        ]},
+        { h:"Permitted use and prohibited conduct", b:[
+          {t:"p",x:"You agree to use the App only for lawful, personal purposes. The following is strictly prohibited:"},
+          {t:"ul",x:[
+            "Sending spam, unsolicited bulk messages, or abusive marketing;",
+            "Using the App for harassment, fraud, scams, or any illegal activity;",
+            "Violating WhatsApp/Meta's Terms of Service or third-party rights;",
+            "Attempting to reverse engineer, decompile, or interfere with the App;",
+            "Collecting third-party data without authorization."
+          ]},
+          {t:"p",x:"You are solely responsible for the numbers you enter and the messages you send through WhatsApp."}
+        ]},
+        { h:"Relationship with WhatsApp and third-party services", b:[
+          {t:"p",x:"The App only facilitates opening a WhatsApp chat. Sending and receiving messages occur entirely within WhatsApp, a third-party service subject to its own terms and policies. We have no control over WhatsApp's content, availability, or privacy practices."}
+        ]},
+        { h:"Advertising", b:[
+          {t:"p",x:"DigiZap is free and <strong>ad-supported</strong>. We may display ads, including banner ads and full-screen (interstitial) ads shown before redirecting to WhatsApp. Ads are served by partner ad networks (see Privacy Policy)."}
+        ]},
+        { h:"Features", b:[
+          {t:"p",x:"Features such as setting a <strong>default message</strong> and the <strong>history</strong> of recently used numbers are offered for your convenience and may be changed, added, or removed at any time. If the App offers purchases or paid features, the applicable terms will be presented at the time of purchase via the app stores (App Store/Google Play)."}
+        ]},
+        { h:"Intellectual property", b:[
+          {t:"p",x:"The App, its brand, logo, design, and code are owned by Sigaonerd and protected by law. These Terms grant you no rights to such elements other than a limited, personal, non-transferable license to use the App."}
+        ]},
+        { h:"Disclaimer of warranties", b:[
+          {t:"p",x:"The App is provided \"as is\" and \"as available\", without warranties of any kind. We do not warrant that the App will be error-free, uninterrupted, or that redirection to WhatsApp will work on every device or situation."}
+        ]},
+        { h:"Limitation of liability", b:[
+          {t:"p",x:"To the maximum extent permitted by applicable law, Sigaonerd shall not be liable for indirect, incidental, or consequential damages arising from the use or inability to use the App, including messages sent to incorrect numbers."}
+        ]},
+        { h:"Changes to the Terms", b:[
+          {t:"p",x:"We may update these Terms from time to time. The current version is always identified by the \"Last updated\" date. Continued use of the App after changes constitutes acceptance of the new Terms."}
+        ]},
+        { h:"Governing law and venue", b:[
+          {t:"p",x:"These Terms are governed by the laws of the Federative Republic of Brazil. The courts of Maringá/PR shall have jurisdiction over any disputes, waiving any other, however privileged."}
+        ]},
+        { h:"Contact", b:[
+          {t:"p",x:"Questions about these Terms may be sent to <a href=\"mailto:digizap@sigaonerd.com.br\">digizap@sigaonerd.com.br</a>."}
+        ]}
+      ]},
+      { id:"privacy", title:"Privacy Policy", secs:[
+        { h:"Introduction", b:[
+          {t:"p",x:"This Privacy Policy explains how <strong>DigiZap</strong> handles information when used. We value your privacy and follow the principle of data minimization. This Policy should be read together with the Terms of Use."},
+          {t:"note",x:"Summary: DigiZap has no account/login. The numbers you type, the default message, and the history are <strong>stored only on your device</strong>. We do not access your contacts."}
+        ]},
+        { h:"Data we handle", b:[
+          {t:"h4",x:"Information you provide"},
+          {t:"ul",x:[
+            "Phone numbers you type to open chats;",
+            "Default message you optionally set;",
+            "History of recently used numbers (up to 10)."
+          ]},
+          {t:"p",x:"This data is stored <strong>locally on your device</strong> and is not sent to our servers."},
+          {t:"h4",x:"Automatically collected information"},
+          {t:"p",x:"Our advertising and analytics partners may collect device data (such as advertising identifier, model, operating system, language, and usage/diagnostic data) to serve ads and measure performance, per their policies."},
+          {t:"p",x:"We <strong>do not collect</strong> your contact list and <strong>have no access</strong> to the content of your WhatsApp conversations."}
+        ]},
+        { h:"How we use data", b:[
+          {t:"ul",x:[
+            "Provide the core function of opening WhatsApp chats;",
+            "Keep the history and default message on your device;",
+            "Display and measure ads that keep the App free;",
+            "Diagnose issues and improve stability and experience."
+          ]}
+        ]},
+        { h:"Local storage", b:[
+          {t:"p",x:"The information you enter stays in your device's local storage. Uninstalling the App or using the \"Clear\" option in the history removes that local data."}
+        ]},
+        { h:"Advertising and partners", b:[
+          {t:"p",x:"To keep the App free, we use ad networks — for example, <strong>Google AdMob</strong>. These networks may use advertising identifiers and cookies/SDKs to serve potentially personalized ads. Learn more and adjust your preferences at:"},
+          {t:"ul",x:[
+            "Google / AdMob privacy: <a href=\"https://policies.google.com/privacy\" target=\"_blank\" rel=\"noopener\">policies.google.com/privacy</a>",
+            "How Google uses data: <a href=\"https://policies.google.com/technologies/partner-sites\" target=\"_blank\" rel=\"noopener\">policies.google.com/technologies/partner-sites</a>"
+          ]},
+          {t:"p",x:"Depending on your region and consent, ads may be personalized or non-personalized."}
+        ]},
+        { h:"Data sharing", b:[
+          {t:"p",x:"We do not sell your personal data. Sharing occurs only with advertising/analytics providers necessary for the App to function, or when required by law, court order, or competent authority."}
+        ]},
+        { h:"Redirecting to WhatsApp", b:[
+          {t:"p",x:"When you open a chat, you are directed to the WhatsApp app or website. From that point, your information is governed by the WhatsApp/Meta privacy policy, over which we have no control."}
+        ]},
+        { h:"Device permissions", b:[
+          {t:"p",x:"The App is designed to work with minimal permissions. We do not request access to your contacts for the core function. Any additional permissions, if needed, will be requested transparently at the time of use."}
+        ]},
+        { h:"Security", b:[
+          {t:"p",x:"We adopt reasonable technical and organizational measures to protect information. However, no method of transmission or storage is fully secure, and we cannot guarantee absolute security."}
+        ]},
+        { h:"Retention and deletion", b:[
+          {t:"p",x:"Local data remains on the device until you delete it (via \"Clear\" in the history or by uninstalling the App). Data processed by advertising partners follows their retention policies."}
+        ]},
+        { h:"Children's privacy", b:[
+          {t:"p",x:"The App is not intended for children under 13. We do not knowingly collect children's data. If you believe a child has provided us data, contact us so we can take appropriate action."}
+        ]},
+        { h:"Your rights", b:[
+          {t:"p",x:"Under applicable law (including Brazil's LGPD — Law No. 13.709/2018 — and, where applicable, the GDPR), you may have the right to access, correct, delete, port, or object to the processing of your data, as well as withdraw consent. To exercise these rights, contact us at the email below."}
+        ]},
+        { h:"International transfers", b:[
+          {t:"p",x:"Advertising and analytics providers may process data on servers located in other countries. In such cases, appropriate safeguards are adopted in accordance with applicable law."}
+        ]},
+        { h:"Changes to this Policy", b:[
+          {t:"p",x:"This Policy may be updated periodically. The \"Last updated\" date indicates the current version. We recommend reviewing it regularly."}
+        ]},
+        { h:"Contact and Data Protection Officer", b:[
+          {t:"p",x:"For questions, requests, or to exercise privacy rights, contact our data protection officer: <a href=\"mailto:digizap@sigaonerd.com.br\">digizap@sigaonerd.com.br</a>. Controller: Sigaonerd."}
+        ]}
+      ]}
+    ]
+  }
+};
+
+/* ============================ RENDER ============================ */
+function blockHTML(blk){
+  if(blk.t==="p") return '<p>'+blk.x+'</p>';
+  if(blk.t==="h4") return '<h4>'+blk.x+'</h4>';
+  if(blk.t==="ul") return '<ul>'+blk.x.map(li=>'<li>'+li+'</li>').join('')+'</ul>';
+  if(blk.t==="note") return '<div class="note">'+ICON_INFO+'<p>'+blk.x+'</p></div>';
+  return '';
+}
+const PLANE='<svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M21.3 3.2 2.7 10.4c-.9.35-.86 1.65.05 1.95l5.5 1.8 2.1 6.2c.27.8 1.32.95 1.8.26l2.5-3.55 5.2 3.8c.6.44 1.46.1 1.6-.63L23 4.3c.16-.85-.72-1.5-1.7-1.1z" fill="#fff"/></svg>';
+
+function render(lang){
+  const d=DOC[lang];
+  document.documentElement.lang = lang==="pt" ? "pt-BR" : "en";
+  document.getElementById("h-title").textContent=d.title;
+  document.getElementById("h-lede").textContent=d.lede;
+  document.getElementById("h-updated").textContent=d.updated;
+  document.getElementById("toc-title").textContent=d.tocTitle;
+  document.getElementById("f-meta").textContent=d.footMeta;
+
+  let content="", toc="";
+  d.docs.forEach(doc=>{
+    toc+='<div class="grp"><a href="#'+doc.id+'" style="padding:0;color:inherit">'+doc.title+'</a></div>';
+    let secs="";
+    doc.secs.forEach((s,i)=>{
+      const sid=doc.id+"-"+(i+1);
+      toc+='<a href="#'+sid+'">'+(i+1)+'. '+s.h+'</a>';
+      secs+='<section class="sec" id="'+sid+'"><h3><span class="num">'+(i+1)+'.</span><span>'+s.h+'</span></h3>'
+           + s.b.map(blockHTML).join('') + '</section>';
+    });
+    content+='<article class="doc" id="'+doc.id+'"><div class="doc-head"><div class="doc-badge">'+PLANE+'</div><h2>'+doc.title+'</h2></div>'+secs+'</article>';
+  });
+  document.getElementById("content").innerHTML=content;
+  document.getElementById("toc").innerHTML=toc;
+}
+
+(function init(){
+  let lang="pt";
+  try{ lang=localStorage.getItem("dz-legal-lang")||"pt"; }catch(e){}
+  render(lang);
+  document.querySelectorAll("#lang button").forEach(b=>{
+    b.classList.toggle("on", b.dataset.lang===lang);
+    b.addEventListener("click",()=>{
+      const l=b.dataset.lang;
+      try{ localStorage.setItem("dz-legal-lang",l); }catch(e){}
+      document.querySelectorAll("#lang button").forEach(x=>x.classList.toggle("on",x===b));
+      render(l);
+      window.scrollTo({top:0,behavior:"instant"});
+    });
+  });
+})();
+</script>
+</body>
+</html>
